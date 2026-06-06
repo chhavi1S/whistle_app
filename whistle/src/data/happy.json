@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=500",
+    "name": "Riya Sharma",
+    "company": "BY WHISTLE"
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=500",
+    "name": "Ananya Gupta",
+    "company": "BY WHISTLE"
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=500",
+    "name": "Priya Verma",
+    "company": "BY WHISTLE"
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500",
+    "name": "Rahul Mehta",
+    "company": "BY WHISTLE"
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=500",
+    "name": "Sneha Kapoor",
+    "company": "BY WHISTLE"
+  }
+]
